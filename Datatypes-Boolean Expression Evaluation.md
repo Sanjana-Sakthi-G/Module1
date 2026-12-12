@@ -36,3 +36,4 @@ d: 9
 ```
 
 ## Result
+The expressions evaluate to False, True, 2, and 9, respectively.
