@@ -21,3 +21,4 @@ Apollo 11 landed on the moon in 1969
 ```
 
 ## Result
+The program reads and prints the entered string.
