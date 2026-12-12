@@ -19,3 +19,4 @@ T
 a
 ```
 ## Result
+The program prints the two one-character strings on separate lines.
