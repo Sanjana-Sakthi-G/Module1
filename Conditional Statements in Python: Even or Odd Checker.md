@@ -25,3 +25,4 @@ Enter a number: 4
 EVEN
 ```
 ## Result
+The program correctly identifies positive and negative integers as even or odd.
