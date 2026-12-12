@@ -30,3 +30,4 @@ Real part: 3.0
 Imaginary part: 4.0
 ```
 ## Result
+The program constructs and displays the complex number and each of its components.
